@@ -20,16 +20,7 @@
 
 **Ninjadrop** is a freelance-commissioned web platform designed to browse, filter, and access private supplier contacts for international luxury, streetwear, and lifestyle brands.
 
----
-
-## ✨ Key Features
-
-* 📦 **Global Brand Database:** Structured view of verified private suppliers around the world.
-* 🔍 **Supplier Filtering & Search:** Modern UI for searching suppliers by brand category, region, and shipping options.
-* 🛍️ **E-Commerce & Freelance Layout:** Conversion-focused landing pages designed for service ordering and access unlock.
-* 📱 **Responsive Design:** Completely optimized for seamless viewing across smartphones, tablets, and desktops.
-
----
+ 
 
 ## 📁 Project Structure
 

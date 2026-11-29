@@ -20,14 +20,14 @@
 
 Landing page for NinjaDrop, a paid database of private suppliers of brand-name goods. Freelance project.
 
-Site language: Russian.
+Site language: English.
 
 ## Pages
 
 | Page | File |
 |---|---|
 | Landing page | `index.html` |
-| Alternative version | `indexxra.html` |
+| Romanian version | `indexxra.html` |
 
 ## Project structure
 

@@ -617,6 +617,41 @@ background-color: #8553e3;
     text-align: center;
   }
 
+  /* English text headings (replace the former outlined-text SVG headings) */
+  .heading-who,
+  .heading-private,
+  .heading-pros {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    line-height: 1.1;
+    text-align: center;
+    position: relative;
+  }
+
+  .heading-who {
+    color: #fff;
+    text-transform: uppercase;
+    font-size: min(78px, 8vw);
+    letter-spacing: 0.01em;
+  }
+
+  .heading-private {
+    color: #8553e3;
+    background: linear-gradient(90deg, #8553e3 0%, #a77bff 50%, #8553e3 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: min(58px, 6vw);
+    margin-top: 0.1em;
+  }
+
+  .heading-pros {
+    color: #fff;
+    font-size: clamp(26px, 3.4vw, 50px);
+    padding: 0 16px;
+  }
+
   .flag {
     margin: auto;
     text-align: end;
